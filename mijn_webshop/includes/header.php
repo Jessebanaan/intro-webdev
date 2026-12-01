@@ -12,8 +12,8 @@
             <h1>Koop een raceauto</h1>
             <ul id="menu">
                 <li><a href="index.php">Producten</a></li>
-                <li><a href="#">Over ons</a></li>
-                <li><a href="#">Contact</a></li>
+                <li><a href="overons.php">Over ons</a></li>
+                <li><a href="contact.php">Contact</a></li>
             </ul>
         </div> <!-- einde header -->
         <div id="content">

@@ -24,6 +24,7 @@ $product = $stmt->fetch();
     <?php include "includes/header.php"; ?>
 
     <div class="detail-container">
+      <a href="index.php" class="knop"> ← Terug naar overzicht</a>
       <?php if ($product) { ?>
         <h1><?php echo htmlspecialchars($product['naam']); ?></h1>
         <img
@@ -32,11 +33,9 @@ $product = $stmt->fetch();
         />
         <p class="prijs">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
         <p><?php echo htmlspecialchars($product['omschrijving']); ?></p>
-        <a href="index.php" class="knop">Terug naar overzicht</a>
       <?php } else { ?>
         <h1>Raceauto niet gevonden</h1>
         <p>Dit product bestaat niet of de link is onjuist.</p>
-        <a href="index.php" class="knop">Terug naar overzicht</a>
       <?php } ?>
     </div>
 
