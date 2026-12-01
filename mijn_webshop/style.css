@@ -1,11 +1,11 @@
 body {
   margin: 0;
   font-family: "Segoe UI", Arial, sans-serif;
-  /* Achtergrondfoto  */
+  /* Achtergrondfoto */
   background-image: url("images/imsadaytona.webp");
-  background-size: cover; 
-  background-position: center; 
-  background-attachment: fixed; 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
 }
 
 #header {
@@ -37,6 +37,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  align-items: stretch;
   gap: 15px;
 }
 
@@ -51,56 +52,76 @@ body {
 
 .product-kaart img {
   width: 100%;
-  height: auto;
+  height: 190px;
+  object-fit: cover;
   border: 10px solid #c9c9c9;
   box-sizing: border-box;
+  display: block;
 }
 
 .product-kaart img:hover {
   border: 10px solid #747474;
 }
 
+.detail-container {
+  background-color: rgba(255, 255, 255, 0.9);
+  max-width: 800px;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.detail-container img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border: 10px solid #c9c9c9;
+  box-sizing: border-box;
+  display: block;
+}
+
 /* Formulier: maximaal 400px breed */
 .formulier {
-    max-width: 400px;
+  max-width: 400px;
 }
 
 /* Elk veld: label boven het invoervak, ruimte eronder */
 .veld {
-    margin-bottom: 15px;
+  margin-bottom: 15px;
 }
 
 .veld label {
-    display: block;          /* label op een eigen regel */
-    margin-bottom: 5px;
-    font-weight: bold;
+  display: block; /* label op een eigen regel */
+  margin-bottom: 5px;
+  font-weight: bold;
 }
 
 /* Alle invoervelden even breed */
 .veld input,
 .veld select {
-    width: 100%;
-    padding: 8px;
-    border: 1px solid #cccccc;
-    border-radius: 4px;
-    font-size: 16px;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 16px;
 }
 
 /* Vinkje en label naast elkaar */
 .vinkje {
-    display: flex;
-    gap: 8px;
-    align-items: center;
+  display: flex;
+  gap: 8px;
+  align-items: center;
 }
 
 .vinkje input {
-    width: auto;
+  width: auto;
 }
 
 input.knop {
-    border: none;
-    font-size: 16px;
-    cursor: pointer;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
 }
 
 #footer {
