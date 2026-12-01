@@ -1,7 +1,6 @@
 body {
   margin: 0;
   font-family: "Segoe UI", Arial, sans-serif;
-  /* Achtergrondfoto */
   background-image: url("images/imsadaytona.webp");
   background-size: cover;
   background-position: center;
@@ -9,7 +8,7 @@ body {
 }
 
 #header {
-  background-color: rgba(116, 116, 116, 0.9); /* Licht doorzichtig grijs */
+  background-color: rgba(116, 116, 116, 0.9);
   color: white;
   padding: 5px;
   position: sticky;
@@ -18,8 +17,8 @@ body {
 }
 
 #content {
-  background-color: rgba(255, 255, 255, 0.9); /* Licht wit vlak zodat de achtergrondfoto zacht blijft */
-  max-width: 800px;
+  background-color: rgba(255, 255, 255, 0.9);
+  max-width: 96vw;
   margin: 25px auto;
   padding: 25px;
   border-radius: 8px;
@@ -27,32 +26,31 @@ body {
 }
 
 #producten {
-  background-color: rgba(
-    238,
-    238,
-    238,
-    0.9
-  ); /* Maakt het vlak achter de producten licht doorzichtig */
+  background-color: rgba(238, 238, 238, 0.9);
+  width: 96vw;
+  max-width: none;
+  margin: 15px auto;
+  margin-left: calc(50% - 48vw);
   padding: 20px;
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  align-items: stretch;
-  gap: 15px;
+  gap: 20px;
+  box-sizing: border-box;
+  border-radius: 8px;
 }
 
 .product-kaart {
   background-color: #ffffff;
   border: 1px solid #dddddd;
   padding: 20px;
-  width: 350px;
+  flex: 1 1 30%;
   box-sizing: border-box;
   border-radius: 8px;
 }
 
 .product-kaart img {
   width: 100%;
-  height: 190px;
+  height: 220px;
   object-fit: cover;
   border: 10px solid #c9c9c9;
   box-sizing: border-box;
@@ -60,44 +58,42 @@ body {
 }
 
 .product-kaart img:hover {
-  border: 10px solid #747474;
+  border-color: #747474;
 }
 
 .detail-container {
   background-color: rgba(255, 255, 255, 0.9);
-  max-width: 800px;
-  margin: 25px auto;
+  width: 96vw;
+  max-width: 1400px;
+  margin: 15px auto;
   padding: 25px;
-  border-radius: 8px;
   box-sizing: border-box;
+  border-radius: 8px;
 }
 
 .detail-container img {
   width: 100%;
-  max-width: 600px;
+  max-width: 900px;
   height: auto;
   border: 10px solid #c9c9c9;
   box-sizing: border-box;
   display: block;
 }
 
-/* Formulier: maximaal 400px breed */
 .formulier {
   max-width: 400px;
 }
 
-/* Elk veld: label boven het invoervak, ruimte eronder */
 .veld {
   margin-bottom: 15px;
 }
 
 .veld label {
-  display: block; /* label op een eigen regel */
+  display: block;
   margin-bottom: 5px;
   font-weight: bold;
 }
 
-/* Alle invoervelden even breed */
 .veld input,
 .veld select {
   width: 100%;
@@ -107,7 +103,6 @@ body {
   font-size: 16px;
 }
 
-/* Vinkje en label naast elkaar */
 .vinkje {
   display: flex;
   gap: 8px;
