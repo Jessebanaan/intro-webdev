@@ -15,17 +15,12 @@
         <a href="index.php" class="knop"> ← Terug naar overzicht</a>
         <h3>Over ons</h3>
         <p>
-          Wij zijn gespecialiseerd in serieuze raceauto's voor circuitdagen,
-          endurance en klantensport. Van instapklasses tot topmodellen helpen
-          wij coureurs en teams aan de juiste auto op de baan.
-        </p>
-        <p>
-          Elke raceauto wordt zorgvuldig gecontroleerd op techniek, historie en
-          inzetbaarheid, zodat jij direct kunt focussen op rijden en prestaties.
+          Wij zijn gespecialiseerd in serieuze raceauto's voor races. Van instapklasses tot de beste modellen
+           helpen wij coureurs en teams aan de juiste auto op de baan.
         </p>
       </div>
     </div>
 
     <?php include "includes/footer.php"; ?>
   </body>
-</html>
+</html>w

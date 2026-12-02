@@ -1,10 +1,10 @@
 <?php
 include "includes/db.php";
 
-// Haal het id uit de URL (bijv. detail.php?id=2)
+// Haal het id uit de URL
 $id = isset($_GET['id']) ? (int) $_GET['id'] : 0;
 
-// Haal precies één product op met een prepared statement
+// Haal 1 product op met een prepared statement
 $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = :id");
 $stmt->execute(['id' => $id]);
 $product = $stmt->fetch();
@@ -35,7 +35,7 @@ $product = $stmt->fetch();
         <p><?php echo htmlspecialchars($product['omschrijving']); ?></p>
       <?php } else { ?>
         <h1>Raceauto niet gevonden</h1>
-        <p>Dit product bestaat niet of de link is onjuist.</p>
+        <p>Dit product bestaat niet.</p>
       <?php } ?>
     </div>
 
