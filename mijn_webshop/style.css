@@ -10,7 +10,7 @@ body {
 #header {
   background-color: rgba(116, 116, 116, 0.9);
   color: white;
-  padding: 5px;
+  padding: 1px;
   position: sticky;
   top: 0;
   z-index: 1000;

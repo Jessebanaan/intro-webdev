@@ -32,6 +32,8 @@ $product = $stmt->fetch();
           alt="<?php echo htmlspecialchars($product['naam']); ?>"
         />
         <p class="prijs">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
+              <a href="bestellen.php?id=<?php echo htmlspecialchars($product['id']); ?>" class="knop">Bestellen</a>
+
         <p><?php echo htmlspecialchars($product['omschrijving']); ?></p>
       <?php } else { ?>
         <h1>Raceauto niet gevonden</h1>
